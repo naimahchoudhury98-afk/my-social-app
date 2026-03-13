@@ -17,6 +17,7 @@ A social network app built with Next.js, Supabase, and Clerk authentication.
 - Setting up Clerk middleware with the src directory
 - Understanding how clerk_id connects users to posts in the database
 - Debugging the dynamic user profile route
+- Found some dependency conflics when installing packages, I think it is due to versions installed. Used google to try and debug this. When deploying to Vercel, there was an error. Used google to troubleshoot, and used .npmrc to fix this. 
 
 ## What Went Well
 - Connecting Next.js to Supabase using pg
